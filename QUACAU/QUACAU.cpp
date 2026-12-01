@@ -1,4 +1,6 @@
 // Source: https://old.ntucoder.net/Problem/Details/3307
+// Title: QUACAU
+// Topic: Greedy
 #include <bits/stdc++.h>
 
 using namespace std;

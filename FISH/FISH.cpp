@@ -1,4 +1,6 @@
-// Source: https://old.ntucoder.net/Problem/Details/93
+// Source: NTUCoder, problem FISH
+// Title: FISH
+// Topic: Greedy
 #include <bits/stdc++.h>
 using namespace std;
 

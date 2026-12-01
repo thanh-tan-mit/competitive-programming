@@ -1,3 +1,6 @@
+// Source: https://open.kattis.com/problems/almostunionfind
+// Title: Almost Union-Find
+// Topic: DSU
 #include <bits/stdc++.h>
 using namespace std;
 

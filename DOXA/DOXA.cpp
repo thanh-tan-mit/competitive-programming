@@ -1,4 +1,6 @@
 // Source: https://old.ntucoder.net/Problem/Details/105
+// Title: DOXA
+// Topic: Greedy
 #include <bits/stdc++.h>
 
 using namespace std;

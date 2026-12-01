@@ -1,4 +1,6 @@
 // Source: https://open.kattis.com/problems/sylvester
+// Title: Sylvester Construction
+// Topic: Bit manipulation
 #include <iostream>
 
 using namespace std;

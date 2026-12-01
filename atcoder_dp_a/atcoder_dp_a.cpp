@@ -1,4 +1,6 @@
 // Source: https://oj.vnoi.info/problem/atcoder_dp_a
+// Title: Frog 1
+// Topic: DP
 #include <bits/stdc++.h>
 using namespace std;
 

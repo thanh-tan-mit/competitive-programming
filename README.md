@@ -1,94 +1,67 @@
-# 🧠 Competitive Programming
+# Competitive Programming
 
-A personal repository dedicated to **competitive programming, data structures, algorithms, and problem-solving**.
+[![ci](https://github.com/thanh-tan-mit/competitive-programming/actions/workflows/ci.yml/badge.svg)](https://github.com/thanh-tan-mit/competitive-programming/actions/workflows/ci.yml)
+![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
 
-This repository documents my journey of improving algorithmic thinking, writing efficient code, and mastering problem-solving techniques through consistent practice.
+My C++ solutions to problems from VNOJ, NTUCoder and Kattis.
 
-## 🎯 Goals
+## Quick start
 
-- Strengthen algorithmic thinking and problem-solving skills.
-- Master essential data structures and algorithms.
-- Improve time and space complexity analysis.
-- Practice writing clean, efficient, and optimized C++ code.
-- Prepare for competitive programming contests and technical interviews.
-- Track progress and document useful problem-solving patterns.
+Everything runs through the Makefile.
 
-## 🛠️ Tech Stack
-
-- **Primary Language:** C++ (C++17 / C++20)
-- **Additional Languages:** Go, Python
-- **Platforms:** LeetCode, Codeforces, HackerRank, AtCoder
-- **Tools:** GCC, Clang, VS Code, Git
-
-## 📚 Topics Covered
-
-| Category | Topics |
-|---|---|
-| Fundamentals | Arrays, Strings, Mathematics, Bit Manipulation |
-| Searching & Sorting | Binary Search, Sorting Algorithms |
-| Problem-Solving Patterns | Two Pointers, Sliding Window, Prefix Sum |
-| Data Structures | Stack, Queue, Hash Map, Linked List, Heap |
-| Trees | Binary Trees, BST, Segment Trees |
-| Graphs | BFS, DFS, Dijkstra, Union-Find |
-| Dynamic Programming | Memoization, Tabulation, Knapsack |
-| Advanced Algorithms | Greedy, Backtracking, Divide & Conquer |
-
-## 📁 Repository Structure
-
-```text
-competitive-programming/
-├── arrays/
-├── strings/
-├── binary-search/
-├── two-pointers/
-├── sliding-window/
-├── linked-list/
-├── stack-and-queue/
-├── trees/
-├── graphs/
-├── dynamic-programming/
-├── greedy/
-├── bit-manipulation/
-├── mathematics/
-├── contests/
-└── README.md
+```sh
+make                          # compile and run hello_world
+make execute=liq              # compile and run liq/liq.cpp
+make execute=liq SRC=<file>   # run one specific file in that folder
+make create=<name>            # start a new problem from template.cpp
+make clean                    # delete every a.out
 ```
 
-Each directory contains solutions organized by topic, with a focus on correctness, efficiency, and readability.
+You need GCC with C++17, because the solutions include `bits/stdc++.h`. Apple clang doesn't ship that header, so on macOS run `brew install gcc` and pass `CXX=g++-<version>`.
 
-## 💡 Problem-Solving Approach
+## Problems
 
-For each problem, I aim to follow a structured approach:
+The table comes from the headers in the solution files. Don't edit it by hand.
 
-1. **Understand:** Identify the requirements, constraints, and edge cases.
-2. **Analyze:** Explore possible approaches, starting from brute force.
-3. **Optimize:** Select suitable algorithms and data structures.
-4. **Implement:** Write clean and efficient code.
-5. **Validate:** Test edge cases and analyze time and space complexity.
-6. **Reflect:** Document key insights and reusable techniques.
+<!-- problems:start -->
+| Problem | Judge | Topic | Code |
+| --- | --- | --- | --- |
+| [Almost Union-Find](https://open.kattis.com/problems/almostunionfind) | Kattis | DSU | [`almost_union_find`](./almost_union_find/almost_union_find.cpp) |
+| [Frog 1](https://oj.vnoi.info/problem/atcoder_dp_a) | VNOJ | DP | [`atcoder_dp_a`](./atcoder_dp_a/atcoder_dp_a.cpp) |
+| [Knapsack 1](https://oj.vnoi.info/problem/atcoder_dp_d) | VNOJ | DP, 0/1 knapsack | [`atcoder_dp_d`](./atcoder_dp_d/atcoder_dp_d.cpp) |
+| [Knapsack 1 (1D array)](https://oj.vnoi.info/problem/atcoder_dp_d) | VNOJ | DP, 0/1 knapsack | [`atcoder_dp_d_optimize`](./atcoder_dp_d_optimize/atcoder_dp_d_optimize.cpp) |
+| [DOXA](https://old.ntucoder.net/Problem/Details/105) | NTUCoder | Greedy | [`DOXA`](./DOXA/DOXA.cpp) |
+| FISH | NTUCoder | Greedy | [`FISH`](./FISH/FISH.cpp) |
+| [Hello World!](https://open.kattis.com/problems/hello) | Kattis | Warm-up | [`hello_world`](./hello_world/hello_world.cpp) |
+| [KIVU](https://old.ntucoder.net/Problem/Details/93) | NTUCoder | Sorting, two pointers | [`KIVU`](./KIVU/KIVU.cpp) |
+| [Longest increasing subsequence (easy)](https://oj.vnoi.info/problem/liq) | VNOJ | DP, LIS | [`liq`](./liq/liq.cpp) |
+| [PTSO](https://old.ntucoder.net/Problem/Details/81) | NTUCoder | Number theory, prime factorization | [`PTSO`](./PTSO/PTSO.cpp) |
+| [QUACAU](https://old.ntucoder.net/Problem/Details/3307) | NTUCoder | Greedy | [`QUACAU`](./QUACAU/QUACAU.cpp) |
+| [Sylvester Construction](https://open.kattis.com/problems/sylvester) | Kattis | Bit manipulation | [`sylvester_construction`](./sylvester_construction/sylvester_construction.cpp) |
 
-## 📈 Learning Philosophy
+<sub>12 solutions. Generated by `scripts/update_index.py`.</sub>
+<!-- problems:end -->
 
-> Don't just memorize solutions. Understand why they work, when to use them, and how to optimize them.
+## What a solution file looks like
 
-Competitive programming is not only about solving problems quickly. It's about developing logical thinking, recognizing patterns, and making better engineering decisions.
+Each file starts with three comment lines. `scripts/update_index.py` reads them to build the table above.
 
-## 🔗 Practice Platforms
+```cpp
+// Source: https://oj.vnoi.info/problem/liq
+// Title: Longest increasing subsequence (easy)
+// Topic: DP, LIS
+#include <bits/stdc++.h>
+```
 
-- [LeetCode](https://leetcode.com/)
-- [Codeforces](https://codeforces.com/)
-- [AtCoder](https://atcoder.jp/)
-- [HackerRank](https://www.hackerrank.com/)
-- [CSES Problem Set](https://cses.fi/problemset/)
+## Adding a problem
 
-## 👨‍💻 Author
+1. Run `make create=<name>` to copy `template.cpp` to `<name>/<name>.cpp`.
+2. Fill in Source, Title and Topic at the top.
+3. Solve it, then run `make execute=<name>`.
+4. Run `python3 scripts/update_index.py` to refresh the table.
 
-**Tan Hu**
+On every push, CI compiles all solutions with `g++ -std=c++17 -Wall -Wextra` and checks that the table is up to date.
 
-Backend Engineer | Algorithm Enthusiast | Lifelong Learner
+## License
 
-*Keep learning. Keep solving. Keep improving.*
-
----
-
-⭐ If you find this repository useful, consider giving it a star!
+[MIT](./LICENSE)

@@ -1,0 +1,32 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile every solution
+        run: |
+          set -e
+          status=0
+          for src in */*.cpp; do
+            if g++ -std=c++17 -O2 -Wall -Wextra "$src" -o /tmp/a.out; then
+              echo "ok   $src"
+            else
+              echo "FAIL $src"
+              status=1
+            fi
+          done
+          exit $status
+
+      - name: Check the problem table in README.md
+        run: python3 scripts/update_index.py --check

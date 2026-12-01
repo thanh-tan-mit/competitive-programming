@@ -1,4 +1,6 @@
 // Source: https://oj.vnoi.info/problem/liq
+// Title: Longest increasing subsequence (easy)
+// Topic: DP, LIS
 #include <bits/stdc++.h>
 
 using namespace std;

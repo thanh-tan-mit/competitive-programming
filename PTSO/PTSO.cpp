@@ -1,4 +1,6 @@
 // Source: https://old.ntucoder.net/Problem/Details/81
+// Title: PTSO
+// Topic: Number theory, prime factorization
 #include <bits/stdc++.h>
 
 using namespace std;

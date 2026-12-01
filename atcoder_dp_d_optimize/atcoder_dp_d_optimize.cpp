@@ -1,4 +1,6 @@
 // Source: https://oj.vnoi.info/problem/atcoder_dp_d
+// Title: Knapsack 1 (1D array)
+// Topic: DP, 0/1 knapsack
 #include <bits/stdc++.h>
 using namespace std;
 
